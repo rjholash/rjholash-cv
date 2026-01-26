@@ -82,20 +82,21 @@
 \newfontfamily\bodyfont
 [BoldFont=texgyreheros-bold.otf,
 ItalicFont=texgyreheros-italic.otf,
-BoldItalicFont=texgyreheros-bolditalic.otf]
+BoldItalicFont=texgyreheros-bolditalic.otf,
+Path=./img/]
 {texgyreheros-regular.otf}
-\newfontfamily\thinfont[]{Lato-Light.ttf}
+\newfontfamily\thinfont[Path=./img/]{Lato-Light.ttf}
 % or for thiner version
-%\newfontfamily\thinfont[]{Lato-Hairline.ttf}
-\newfontfamily\headingfont[]{texgyreheros-bold.otf}
+%\newfontfamily\thinfont[Path=./img/]{Lato-Hairline.ttf}
+\newfontfamily\headingfont[Path=./img/]{texgyreheros-bold.otf}
 
 \defaultfontfeatures{Mapping=tex-text}
 \setmainfont
 [Mapping=tex-text, Color=textcolor,
 BoldFont=texgyreheros-bold.otf,
 ItalicFont=texgyreheros-italic.otf,
-BoldItalicFont=texgyreheros-bolditalic.otf
-]
+BoldItalicFont=texgyreheros-bolditalic.otf,
+Path=./img/]
 {texgyreheros-regular.otf}
 
 \setmathfont{latinmodern-math.otf}
@@ -123,7 +124,7 @@ BoldItalicFont=texgyreheros-bolditalic.otf
       \fontsize{14pt}{24pt}\color{UC_gold}%
       \headingfont #3%
     };
-    \node [anchor=west, xshift=16.8cm, yshift= -1.3cm] at (current page.north west) {\includegraphics[width=3cm,height=2.5cm]{UC-vert-rgb.png}}; % Add the image file path here
+    \node [anchor=west, xshift=16.8cm, yshift= -1.3cm] at (current page.north west) {\includegraphics[width=3cm,height=2.5cm]{img/UC-vert-rgb.png}}; % Add the image file path here
   \end{tikzpicture}
   \vspace{0.5cm}
   \vspace{-2\parskip}
@@ -141,7 +142,7 @@ BoldItalicFont=texgyreheros-bolditalic.otf
 %       \fontsize{14pt}{24pt}\color{UC_gold}%
 %       \bodyfont #3%
 %     };
-%     \node [anchor=west, xshift=15.8cm, yshift=-0.3cm] at (current page.north west) {\includegraphics[width=3cm,height=1.5cm]{UC-vert-black.png}}; % Add the image file path here
+%     \node [anchor=west, xshift=15.8cm, yshift=-0.3cm] at (current page.north west) {\includegraphics[width=3cm,height=1.5cm]{img/UC-vert-black.png}}; % Add the image file path here
 %   \end{tikzpicture}
 %   \vspace{0.5cm}
 %   \vspace{-2\parskip}
@@ -364,11 +365,12 @@ BoldItalicFont=texgyreheros-bolditalic.otf
   {%
    % \footnotesize\addfontfeature{Color=darkgray}\itshape%
     \footnotesize\addfontfeature{Color=lightgray}\itshape%
-     \printfield{booktitle}%
+    \iffieldundef{chapter}{}{\printtext{Chapter }\printfield{chapter}\addcolon\space}%
+    \printfield{booktitle}%
     \setunit*{\addcomma\space}%
     \printfield{year}%
     \setunit{\space}%
-    \printfield{chapter}%
+    \iffieldundef{pages}{}{\addcomma\space pp. \printfield{pages}}%
     \newunit%
     \printlist{publisher}%
     \setunit*{\addcomma\space}%

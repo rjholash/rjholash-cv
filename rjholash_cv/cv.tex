@@ -1,11 +1,14 @@
-%!TEX TS-program = xelatex
+ %!TEX TS-program = xelatex
+\makeatletter
+\def\input@path{{img/}}
+\makeatother
 \documentclass[]{friggeri-cv}
 \usepackage{afterpage}
 \usepackage{xcolor}
 \usepackage{smartdiagram}
 \usepackage{fontspec}
 \usepackage{metalogo}
-\usepackage{dtklogos}
+\usepackage{img/dtklogos}
 \usepackage{tikz}
 \usepackage{bibentry}
 \usepackage{tabularx}
@@ -51,10 +54,9 @@
 }}
 
 \section{Professional Summary}
-Exercise physiologist and computational biologist specializing in skeletal muscle physiology, 3D stochastic modeling, and calcium diffusion in sarcomeres. Extensive experience in data science applications to human performance, innovative teaching methodologies, and interdisciplinary research collaboration.
-
-\section{Address}
-  \includegraphics[height=0.8cm]{UC-vert-black.png} Associate Professor, Faculty of Kinesiology, University of Calgary: Office KNB 436 %,\\ 2500 University Dr. N.W., Calgary, AB. Canada T2N 1N4
+Exercise physiologist and computational biologist specializing in skeletal muscle physiology, 3D stochastic modeling, and calcium diffusion in sarcomeres. Extensive experience in data science applications to human performance, scholarship of teaching and learning in exercise physiology, and interdisciplinary research collaboration bridging scientific discovery with educational innovation.\section{Address}
+  %\includegraphics[height=0.8cm]{img/UC-vert-black.png} 
+\textbf{Faculty of Kinesiology, University of Calgary: Office KNB 436} %,\\ 2500 University Dr. N.W., Calgary, AB. Canada T2N 1N4}}
     
 \faOrcid\ \url{https://orcid.org/0000-0002-4253-5156}
 
@@ -69,7 +71,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 \section{Education}
 \begin{entrylist}
   \entry
-    {2009 - 2017}
+    {2009-2017}
     {Doctorate in Muscle Physiology}
     {University of Calgary, Canada}
     {Discipline: Skeletal Muscle Physiology.\\
@@ -77,7 +79,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
     {Thesis:  "Three dimensional stochastic computer model of the skeletal muscle half sarcomere: changes in calcium diffusion caused by the myofilament lattice."}\\
     {Committee:} Drs., Brian MacIntosh, Henk ter Keurs, Christian Jacob,  Chris Barclay.}
   \entry
-    {1997 - 2000}
+    {1997-2000}
     {Master of Science}
     {University of Calgary, Canada}
     {Discipline: Exercise Physiology.\\
@@ -86,7 +88,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
      {Committee:Drs., Brian MacIntosh, Stephen Norris, Douglas Syme.}}
   
   \entry
-    {1990 - 1993}
+    {1990-1993}
     {Bachelor's Degree in Physical Education}
     {University of Calgary, Canada}
     {Main subjects: Outdoor Pursuits, Leadership in Extreme Environments.\\
@@ -134,6 +136,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
  %    \printbibliography[type=article, title={{\color{UC_gold}Sub}mitted Journal Articles in Review}, keyword={submitted}, heading= subbibliography]
     %%%%%%%%%%%%%%%%%%%%
   \printbibliography[type=book, title ={{\color{UC_gold}Boo}ks / Book Chapters}, heading= subbibliography]
+  %\printbibliography[type=inbook, heading=subbibliography]
      
       \end{refsection}
       %%%%%%%%%%%%%%%%%%%%%%
@@ -151,12 +154,14 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 
 {\Large\textbf{Current Graduate Students - Committee Member}}
 \begin{entrylist}
-\entry{2021-Present}{PhD. Keenan McDougal}{Faculty of Kinesiology}{\textit{Alterations in fatigue, efficiency, and pedaling mechanics during incremental and constant-load high-intensity cycling}}
+\entry{2025-Present}{MSc. Alyssa Federico}{Medical Science}{\textit{Evaluating the Patient-Reported Outcome Measure Information System (PROMIS) in Sarcoma Patients}}
+\entry{2024-Present}{MSc. Alex Iwasky}{Medical Science}{\textit{ACTIVATION: MSK Oncology| Mobility and Patient Reported Outcomes (PRO) }}
 \entry{2019-Present}{PhD. Jim Griffiths}{Faculty of Kinesiology}{\textit{Heart Rate Novel Methods of Detection}}
 \end{entrylist}
 
 {\Large\textbf{Graduated Students - Committee Member(2021-2024)}}
 \begin{entrylist}
+\entry{2021-2025}{PhD. Keenan McDougal}{Faculty of Kinesiology}{\textit{Alterations in fatigue, efficiency, and pedaling mechanics during incremental and constant-load high-intensity cycling}}
 \entry{2022-2024}{PhD. Gabriele Marinari}{Faculty of Kinesiology}{\textit{New approaches to characterize the V̇O\textsubscript{2} slow component and its physiological mechanisms}}
 \entry{2022-2024}{MSc. Brynn Lindstrom}{Faculty of Kinesiology}{\textit{Does critical power underestimate thresholds in experienced exercisers}}
 \entry{2023-2024}{MSc. Timi Ajayai}{Faculty of Kinesiology}{\textit{Detrended fluctuation analysis of heart rate data during constant intensity exercise}}
@@ -175,7 +180,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 {\Large\textbf{Current Undergraduate Research Students (2024-2025)}}
 \begin{entrylist}
 \entry{2025}{NSERC Award - Sunnie Vuong}{}{Structural Characteristics of Two Muscles from Children with Cerebral Palsy}
-\entry{2025}{PURE Award - Abdul-samad Ahmend}{}{Structural properties and mitochondrial function of cardiac muscle in response to a high-fat and high-sucrose diet in female rats}
+\entry{2025}{PURE Award - Abdul-Samad Ahmed}{}{Structural properties and mitochondrial function of cardiac muscle in response to a high-fat and high-sucrose diet in female rats}
 \entry{2024-2025}{Honours 590 - Dana Litvak}{}{Cold Water Immersion for Exercise-Induced Muscle Damage Recovery: A Systematized Umbrella Review}
 \entry{2024-2025}{Honours 590 - Sia Gaur}{}{Assessing the Impact of Exercise Duration, Intensity, and Modality on Cardiovascular Health Outcomes Using Wearable Technology: A Correlational Analysis}
 \end{entrylist}
@@ -199,12 +204,23 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 \entry{2020-2021}{KNES 604 - Tara McNeil}{}{Physiology of Swimming}
 \end{entrylist}
 
+{\Large\textbf{Student Presentations (2025)}}
+\begin{entrylist}
+\entry{2025}{BURP Summer Student Symposium}{Aug 15, 2025}{\textit{Investigating active force and sarcomeric protein content in gracilis muscle of children with cerebral palsy}. Authors: Latif Omerkhil, Faizan Syed, Venus Joumaa, Jason Howard, Tim Leonard, John Holash, and Walter Herzog.}
+\entry{2025}{McCaig Summer Student Symposia}{Aug 13, 2025}{\textit{Structural Characteristics of Two Muscles from Children with Cerebral Palsy}. Authors: Sunnie Vuong, Venus Joumaa, Faizan Syed, Latif Omerkhil, John Holash, and Walter Herzog.}
+\entry{2025}{McCaig Summer Student Symposia}{Aug 13, 2025}{\textit{STRUCTURAL PROPERTIES AND MITOCHONDRIAL FUNCTION OF CARDIAC MUSCLE IN RESPONSE TO A HIGH-FAT AND HIGH-SUCROSE DIET IN FEMALE RATS}. Authors: Abdul-Samad Ahmed, Barbod Shiri, Mauricio Delgado, Nada Abu Ghazaleh, Hannah Smith, Venus Joumaa, John Holash, and Walter Herzog.}
+\end{entrylist}
+
 %%%%%%%%%%%%%%%%%
 \section{Grants and Awards}
 
 {\Large\textbf{Major Research Grants}}
 \begin{entrylist}
-\entry{2024}{Spark Grant - McCaig Institute for Bone and Joint Health}{\textbf{Grant Value: \$20,000}}{Project: \textit{ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations}. Co-investigator with Dr. Joel Kendal.}
+\entry{2025}{Alberta Spine Foundation }{\textbf{Grant Value: \$75,000}}{Project: \textit{ACTIVATION: Activity Capture To Investigate Voluntary AcTivity in Oncology and Normal populations}. Co-investigator with Drs. Joe Kendal and Fred Nicholls.}
+
+\entry{2025}{SPARK Alberta Project}{\textbf{Activation-Health app}}{Project acceptance with Drs. Joe Kendal and Fred Nicholls to advance and commercialize the technology and research application. Chief technical designer and programmer, and researcher.}
+
+\entry{2024}{Spark Grant - McCaig Institute for Bone and Joint Health}{\textbf{Grant Value: \$20,000}}{Project: \textit{ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations}. Co-investigator with Dr. Joe Kendal.}
 
 \entry{2024}{Science of Teaching and Learning (SOTL) Grant}{\textbf{Grant Value: \$40,000}}{Project: \textit{Evaluating Enhanced Learning Outcomes: Developing a Multimedia Library with Educational Videos and Interactive Tools for Laboratory Training}. Co-investigator with Dr. Venus Joumaa.}
 
@@ -217,7 +233,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 \begin{entrylist}
 \entry{2025}{NSERC Undergraduate Student Research Award - Sunnie Vuong}{\textbf{Grant Value: \$6,000}}{Project: \textit{Structural Characteristics of Two Muscles from Children with Cerebral Palsy}.}
 
-\entry{2025}{PURE Award - Abdul-samad Ahmend}{\textbf{Grant Value: \$6,000}}{Project: \textit{Structural properties and mitochondrial function of cardiac muscle in response to a high-fat and high-sucrose diet in female rats}.}
+\entry{2025}{PURE Award - Abdul-Samad Ahmed}{\textbf{Grant Value: \$7,000}}{Project: \textit{Structural properties and mitochondrial function of cardiac muscle in response to a high-fat and high-sucrose diet in female rats}.}
 
 \entry{2024}{NSERC Undergraduate Student Research Award - Arianna Hu}{\textbf{Grant Value: \$6,000}}{Project: \textit{Investigating the effects of flash freezing on active force production of skinned muscle fibres}.}
 
@@ -226,6 +242,11 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 \entry{2022}{PURE Studentship Grant - Gavin Thomas}{\textbf{Grant Value: \$7,000}}{Project: \textit{Investigating active force in skeletal muscle fibres from children with cerebral palsy}.}
 
 \entry{2022}{Faculty of Kinesiology Undergraduate Research Scholarship - Thomas Manktelow}{\textbf{Grant Value: \$7,000}}{Project: \textit{Objective Analysis of Double-Pole Timing in X-Country Skiing}.}
+\end{entrylist}
+
+{\Large\textbf{Collaborative Research Grants (Application)}}
+\begin{entrylist}
+\entry{2026}{CCS Emerging Scholar's Research Grant (application)}{\textbf{Grant Value: \$598,500}}{Project term: May 15, 2026 to May 14, 2031. Collaborator.}
 \end{entrylist}
 
 {\Large\textbf{Teaching and Recognition Awards}}
@@ -260,7 +281,7 @@ Exercise physiologist and computational biologist specializing in skeletal muscl
 \end{entrylist}
 
 {\Large\textbf{Grant Summary}}
-Total research funding secured: >\$140,000 | Student training awards supervised: \$38,000 | Teaching innovation grants: \$50,000
+Total research funding secured: \$185,000+ | Student training awards supervised: \$39,000 | Teaching innovation grants: \$50,000
 
 
 %%%%%%%%%%%%%%%%%%
@@ -386,10 +407,14 @@ Course portfolio: 6 different courses | Total sections taught: 31+ | Students in
 Committee service: 15+ university committees | External service: 20+ thesis examinations | Conference organization: 8+ major conferences | Professional memberships: 25+ years combined | Community leadership: 20+ years volunteer service
 %%%%%%%%%%%%%%%%%%%%%%
 \section{Media \& Public Engagement}
-\entry{2025}{Exploring the AI Running Revolution}{Run to the Top Podcast | The ultimate running podcast}{Interview with Dr. John Holash  and Dr. Cody Ray van Rassel, AI in running.}{\url{https://open.spotify.com/episode/0yN8RkAbjMh3j2qS2IjOW8}}
-\entry{2024}{Future Tense: Technology is revolutionizing sport performance.} {Interview with Antony Funnell.}{\url{ https://www.abc.net.au/listen/programs/futuretense/technology-future-of-sport-cheating-advancement-performance-peak/104040538}}
+\entry{2025}{Exploring the AI Running Revolution}{Run to the Top Podcast | The ultimate running podcast}{\url{https://open.spotify.com/episode/0yN8RkAbjMh3j2qS2IjOW8}}
+\entry{2025}{Can A Weighted Vest Amp Up Your Daily Walk?}{Canadian Living: Sara Romano}{\url{https://www.canadianliving.com/health-fitness/article/can-a-weighted-vest-amp-up-your-daily-walk}}
+\entry{2025}{How healthy is the polar plunge?}{CBC Radio One - The Early Edition with Stephen Quinn | Dec 31, 2025}{\url{https://www.cbc.ca/listen/live-radio/1-91-the-early-edition/clip/16189894-how-healthy-polar-plunge}}
+\entry{2025}{Cold plunge for the new year}{CBC Radio One Vancouver | Dec 31, 2025 | 7:45am}{}
+\entry{2025}{The science behind cold plunging}{Connect with Sarah Crosbie (AM 770 CHQR, QR Calgary) | Dec 18, 2025 | 3:45pm}{}
+\entry{2024}{Technology is revolutionizing sport performance.} {Future Tense Podcast}{\url{ https://www.abc.net.au/listen/programs/futuretense/technology-future-of-sport-cheating-advancement-performance-peak/104040538}}
 
-\entry{2024} {Calgary Hearld: How to cold down when the heat is on.} {Interview on thermoregulation.} {\url{https://calgaryherald.com/health/diet-fitness/how-to-cool-down-when-the-heat-is-on}}
+\entry{2024} {Calgary Hearld: How to cold down when the heat is on.} {Calgary Hearld} {\url{https://calgaryherald.com/health/diet-fitness/how-to-cool-down-when-the-heat-is-on}}
 
 \entry{2024}{N.S. woman says ocean plunges offering her health benefits}{Global News}{\url{https://globalnews.ca/video/10233505/n-s-woman-says-ocean-plunges-offering-her-health-benefits/}}
 \entry{2024}{Cold Plunges for the new year}{CBC -Edmonton Live}{January 8th}
