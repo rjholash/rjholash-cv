@@ -1,0 +1,35 @@
+{
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "xelatex -> biber -> xelatex*2",
+            "tools": ["xelatex", "biber", "xelatex", "xelatex"]
+        },
+        {
+            "name": "xelatex",
+            "tools": ["xelatex"]
+        }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "xelatex",
+            "command": "xelatex",
+            "args": [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "-output-directory=compiled",
+                "%DOC%"
+            ]
+        },
+        {
+            "name": "biber",
+            "command": "/Users/rjholash/Library/TinyTeX/bin/universal-darwin/biber",
+            "args": [
+                "compiled/%DOCFILE%"
+            ]
+        }
+    ],
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.outDir": "compiled",
+    "latex-workshop.view.pdf.viewer": "tab"
+}

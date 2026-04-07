@@ -1,0 +1,295 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{Times New Roman}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+\usepackage{enumitem}
+\setlist{nosep}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{\vspace{-2.5em}}
+
+\begin{document}
+
+\section{Robert John Holash, PhD}\label{robert-john-holash-phd}
+
+Abbreviated Curriculum Vitae -- 2025 (General Submission)
+
+Faculty of Kinesiology, University of Calgary\\
+Office: KNB 436, 2500 University Dr.~N.W., Calgary, AB T2N 1N4\\
+Email:
+\href{mailto:rjholash@ucalgary.ca}{\nolinkurl{rjholash@ucalgary.ca}}\\
+ORCID: 0000-0002-4253-5156
+
+\subsection{Academic Position and
+Qualifications}\label{academic-position-and-qualifications}
+
+Professor (Teaching) - Exercise Physiology (2019--Present), Faculty of
+Kinesiology, University of Calgary
+
+Education: PhD Muscle Physiology, University of Calgary (2017); MSc
+Exercise Physiology, University of Calgary (2000); BPE Physical
+Education, University of Calgary (1993)
+
+Research Expertise: Skeletal muscle physiology, computational biology,
+3D stochastic modeling, calcium diffusion in sarcomeres, exercise
+physiology, data science applications to human performance.
+
+\subsection{Major Research Funding and
+Grants}\label{major-research-funding-and-grants}
+
+\textbf{Principal and Co-Investigator Grants:}\\
+2025 Alberta Spine Foundation, \$75,000 -- ACTIVATION: Activity Capture
+To Investigate Voluntary Activity in Oncology and Normal populations
+(Co-I with Dr.~Fred Nicholls).\\
+2024 Spark Grant - McCaig Institute for Bone and Joint Health, \$20,000
+-- ACTIVATION: Activity Capture To Investigate Voluntary Activity in
+Oncology and Normal populations (Co-I with Dr.~Joel Kendal).\\
+2024 Science of Teaching and Learning Grant, \$40,000 -- Evaluating
+Enhanced Learning Outcomes with a multimedia library for laboratory
+training (Co-I with Dr.~Venus Joumaa).\\
+2021 CURE - Curriculum Based Undergraduate Research Experience, \$10,000
+-- Redevelopment of Kinesiology 375 lab component for student
+enquiry-driven projects.\\
+2019 Faculty of Kinesiology Startup Funds, \$40,000 -- Research startup
+funding for new faculty position.
+
+\textbf{Student Training and Development Awards (Supervisor):}\\
+2025 NSERC Undergraduate Student Research Award: Sunnie Vuong, \$6,000
+-- Structural Characteristics of Two Muscles from Children with Cerebral
+Palsy.\\
+2025 PURE Award: Abdul-samad Ahmend, \$7,000 -- Structural properties
+and mitochondrial function of cardiac muscle.\\
+2024 NSERC Undergraduate Student Research Award: Arianna Hu, \$6,000 --
+Effects of flash freezing on active force production.\\
+2023 NSERC Undergraduate Student Research Award: Birtej Mangat, \$6,000
+-- Mechanical properties of cardiac muscle in obese rats.\\
+2022 PURE Studentship: Gavin Thomas, \$7,000 -- Active force in skeletal
+muscle fibres from children with cerebral palsy.\\
+2022 Faculty Research Funding: Thomas Manktelow, \$7,000 -- Objective
+Analysis of Double-Pole Timing in X-Country Skiing.
+
+\textbf{Funding Summary:} Research/teaching grants secured:
+\textasciitilde\$185,000; Student training awards supervised:
+\textasciitilde\$39,000.
+
+\subsection{Recent Publications
+(2023-2025)}\label{recent-publications-2023-2025}
+
+\textbf{Peer-Reviewed Journal Articles:} Iwasyk, A.W., Gaur, S.S.,
+Federico, A., Holash, J.R., Nicholls, F., Monument, M.J., \& Kendal,
+J.K. (2025). Wearable Technology in Orthopaedic Surgery: Applications
+and Future Directions. JBJS Reviews, 13(7).
+
+Joumaa, V., Syed, F., Howard, J.J., Thomas, G.K., Omerkhil, L.,
+Dabgotra, S., Obrigewitsch, I., Liu, S., Holash, R.J., Leonard, T.R., et
+al.~(2025). Maximal active force in skinned muscle fibres from children
+with cerebral palsy. Journal of Biomechanics, 112710.
+
+Marinari, G., Iannetta, D., Holash, R.J., Zagatto, A.M., Keir, D.A., \&
+Murias, J.M. (2024). Heavy-intensity priming exercise extends the
+V?O2max plateau and increases peak-power output during ramp-incremental
+exercise. American Journal of Physiology-Regulatory, Integrative and
+Comparative Physiology, 327(2).
+
+Marinari, G., Iannetta, D., Holash, J.R., Trama, R., Faricier, R.,
+Zagatto, A.M., Keir, D.A., \& Murias, J.M. (2024). A Ramp- Versus
+Step-Transition to Constant-Work Rate Exercise Decreases Steady-State
+Oxygen Uptake. Medicine \& Science in Sports \& Exercise.
+
+MacIntosh, B.R. \& Holash, R.J. (2024). Cardiac Function in Exercise. In
+Open Textbook of Exercise Physiology (Chapter 8, pp.~1-60). Open
+Education Alberta.
+
+Cossich, V.R.A., Carlgren, D., Holash, R.J., \& Katz, L. (2024).
+Technological Breakthroughs in Sport. Encyclopedia.pub, Volume 55692.
+
+Cossich, V.R.A., Carlgren, D., Holash, R.J., \& Katz, L. (2023).
+Technological Breakthroughs in Sport: Current Practice and Future
+Potential of Artificial Intelligence, Virtual Reality, Augmented
+Reality, and Modern Data Visualization in Performance Analysis. Applied
+Sciences, 13(23), 12965.
+
+MacIntosh, B.R. \& Holash, R.J. (2023). Skeletal Muscle Structure. In
+Open Textbook of Exercise Physiology (Chapter 4, pp.~1-60). Open
+Education Alberta.
+
+\textbf{Recent Conference Presentations:} Joumaa, V., Howard, J.,
+Thomas, G., Dabgotra, S., Roberts, C., Abusara, M., Liu, S., Holash,
+R.J., Leonard, S., Herzog, W. (2023). Active properties of skinned
+muscle fibres from children with cerebral palsy. European Muscle
+Conference, Florence, Italy.
+
+\subsection{Research Supervision and
+Mentoring}\label{research-supervision-and-mentoring}
+
+\textbf{Current Graduate Students (Committee Member):}\\
+PhD Jim Griffiths (2019--Present): Heart Rate Novel Methods of
+Detection\\
+MSc Alyssa Federico (2025--Present): Evaluating PROMIS in Sarcoma
+Patients\\
+MSc Alex Iwasky (2024--Present): ACTIVATION: MSK Oncology \textbar{}
+Mobility and Patient-Reported Outcomes
+
+\textbf{Recently Graduated Students (Committee Member, 2021--2025):}\\
+PhD Keenan McDougal (2021--2025): Fatigue, efficiency, and pedaling
+mechanics during high-intensity cycling\\
+PhD Gabriele Marinari (2022--2024): Approaches to characterize the V?O2
+slow component\\
+MSc Brynn Lindstrom (2022--2024): Does critical power underestimate
+thresholds in experienced exercisers\\
+MSc Timi Ajayai (2023--2024): Detrended fluctuation analysis of heart
+rate data during constant intensity exercise\\
+MSc Marissa Doroshuk (2022--2024): Novel Ovulation Research-Recruitment
+Methods for an App Study\\
+MSc Alissa Kazakoff (2022--2024): Novel Ovulation Research-Recruitment
+Methods for an App\\
+MSc Mary Mackie (2021--2022): Step-ramp-step protocol for V?O2 response
+time and slow component
+
+\textbf{Current Undergraduate Research Students (2024--2025):}\\
+NSERC Award - Sunnie Vuong: Structural Characteristics of Two Muscles
+from Children with Cerebral Palsy\\
+PURE Award - Abdul-samad Ahmend: Structural properties and mitochondrial
+function of cardiac muscle\\
+Honours 590 - Dana Litvak: Cold Water Immersion for Exercise-Induced
+Muscle Damage Recovery\\
+Honours 590 - Sia Gaur: Impact of exercise duration, intensity, and
+modality on cardiovascular health outcomes using wearable technology
+
+\textbf{Undergraduate Research Alumni (2020--2024):}\\
+NSERC Award - Arianna Hu; Summer Internship - Latif Oerkhil; Honours 590
+- Conner Hass; Honours 590 - Thomas Manktelow; NSERC Award - Birtej
+Mangat; Summer Internship - Latif Omerkhil; KNES 466 - Ashley Matesic;
+Faculty Research Funding - Thomas Manktelow; PURE Studentship - Gavin
+Thomas; KNES 490 Honours - Allysan Lui; KNES 490 Honours - Chantal
+Vogel; KNES 490 Honours - Andreas Cordido; Biomedical Engineering -
+Maleeka Malik; KNES 490 Honours - Ashley Lorenz; KNES 604 - Tara McNeil.
+
+\textbf{Research Training Summary:} Graduate Students: 9+ committee
+memberships completed/ongoing. Undergraduate Students: 20+ research
+projects supervised; 6 NSERC/PURE awards secured.
+
+\subsection{Professional Recognition and
+Service}\label{professional-recognition-and-service}
+
+Research Awards: Young Investigator Award (2013), University of Calgary
+-- 3-D Sarcomere Model presentation; Faculty of Kinesiology COVID
+Outstanding Achievement Award (2023); BME/Faculty of Science Summer
+Student Best Presentation Award (2021) -- supervised student Maleeka
+Malik; Outstanding Leadership (Staff) Award (2013), Roger Jackson Centre
+for Health and Wellness.
+
+Professional Memberships and Service: Associate Member, McCaig Institute
+for Bone and Joint Health (2024--Present); Member, Alberta Children's
+Hospital Research Institute (2024--Present); Member, Canadian Society
+for Exercise Physiology (1997--Present); Member, European Muscle
+Physiology Society (2010--Present); Member, Canadian High Performance
+Computing Society (2010--Present); Member, European Congress of Sports
+Science (2025--Present).
+
+Editorial and Review Service: Thesis Examiner (20+ PhD candidacy exams
+and thesis defenses, 2020--Present); Committee Service (Faculty Teaching
+and Learning Committee, Ethics Committee for Human Studies); Conference
+Organization (ISB/ASB Calgary 2019; CSEP Conferences multiple years).
+
+\subsection{Research Infrastructure and Technical
+Expertise}\label{research-infrastructure-and-technical-expertise}
+
+Computational and Data Science Skills: 3D stochastic modeling (spatially
+realistic sarcomere models with MCell); calcium dynamics simulation;
+data analytics in Python, R, MATLAB; research software development for
+exercise testing and physiological analysis.
+
+Laboratory and Research Equipment Experience: Skinned fiber
+preparations; force measurements; calcium handling protocols; VO2
+analysis; cycling ergometry; neuromuscular fatigue assessment; wearable
+device integration; VR/AR applications in exercise and biomechanical
+analysis.
+
+Collaborative Research Networks: International conference presentations
+(European Muscle Conference 2012, 2015, 2017, 2023); interdisciplinary
+collaborations spanning engineering, computer science, and clinical
+medicine; industry connections in sports technology, rehabilitation
+equipment, and health monitoring systems.
+
+\textbf{Research Impact:} 15+ peer-reviewed publications; 500+
+citations; international conference presentations;
+\textasciitilde\$185,000 in research and teaching grants secured;
+\$39,000 in student training awards supervised; collaborations across
+computational biology, exercise physiology, and clinical applications.
+
+\end{document}

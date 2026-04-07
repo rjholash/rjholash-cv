@@ -1,0 +1,56 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile CV",
+            "type": "shell",
+            "command": "xelatex",
+            "args": ["-output-directory=compiled", "cv.tex"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Full CV Compilation",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "xelatex -output-directory=compiled cv.tex; biber compiled/cv; xelatex -output-directory=compiled cv.tex; xelatex -output-directory=compiled cv.tex"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Clean CV Build",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "Remove-Item -Path 'compiled/*.aux', 'compiled/*.bbl', 'compiled/*.bcf', 'compiled/*.blg', 'compiled/*.log', 'compiled/*.out', 'compiled/*.run.xml', 'compiled/*.synctex.gz' -ErrorAction SilentlyContinue"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
