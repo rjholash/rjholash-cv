@@ -123,4 +123,4 @@ Laboratory and Research Equipment Experience: Skinned fiber preparations; force 
 
 Collaborative Research Networks: International conference presentations (European Muscle Conference 2012, 2015, 2017, 2023); interdisciplinary collaborations spanning engineering, computer science, and clinical medicine; industry connections in sports technology, rehabilitation equipment, and health monitoring systems.
 
-**Research Impact:** 15+ peer-reviewed publications; 500+ citations; international conference presentations; ~$185,000 in research and teaching grants secured; $39,000 in student training awards supervised; collaborations across computational biology, exercise physiology, and clinical applications.
+**Research Impact:** 15+ peer-reviewed publications; 1000+ citations; international conference presentations; ~$185,000 in research and teaching grants secured; $39,000 in student training awards supervised; collaborations across computational biology, exercise physiology, and clinical applications.
