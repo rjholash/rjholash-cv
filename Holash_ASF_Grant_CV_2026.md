@@ -46,9 +46,9 @@ Research Expertise: Skeletal muscle physiology, computational biology, 3D stocha
 ## Major Research Funding and Grants
 
 **Principal and Co-Investigator Research Grants:**  
-**Alberta Spine Foundation (2025), \$75,000.** Project: "ACTIVATION: Activity Capture To Investigate Voluntary AcTivity in Oncology and Normal populations". Co-investigator with Drs. Joe Kendal and Fred Nicholls.
+**Alberta Spine Foundation (2025), \$75,000.** Project: "ECHO" - multi-site activity and patient-reported outcome capture in Canadian Spine Outcomes and Research Network (CSORN) patients, beginning with deformity, ERAS, minimally invasive surgery (MIS), and cervical spondylotic myelopathy (CSM) populations. Co-investigator with Drs. Joe Kendal and Fred Nicholls.
 
-**SPARK Alberta Project (2025): Activation-Health app.** Project acceptance with Drs. Joe Kendal and Fred Nicholls to advance and commercialize the technology and research application. Chief technical designer, programmer, and researcher.
+**SPARK Alberta Project (2025): ECHO.** Project acceptance with Drs. Joe Kendal and Fred Nicholls to advance and commercialize the technology and research application. Chief technical designer, programmer, and researcher.
 
 **Spark Grant - McCaig Institute for Bone and Joint Health (2024), \$20,000.** Project: "ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations". Co-investigator with Dr. Joel Kendal.
 
