@@ -1,7 +1,7 @@
 # HPL Annual Report 2025 (Draft from cv.tex and bibliography.bib)
 
 ## Highlights
-- Alberta Spine Foundation grant (2025): ECHO project, co-investigator with Drs. Joe Kendal and Fred Nicholls.
+- Alberta Spine Foundation grant (2025): ACTIVATION project, co-investigator with Drs. Joe Kendal and Fred Nicholls.
 - SPARK Alberta Project acceptance (2025): Activation-Health app; chief technical designer/programmer and researcher.
 - Public engagement (Dec 2025): three cold-plunge interviews on CBC and CHQR.
 - Student research support (2025): NSERC USRA (Sunnie Vuong) and PURE Award (Abdul-Samad Ahmed).
@@ -93,7 +93,7 @@
 ## Funding Information
 
 ### Grants (received in 2025)
-- Alberta Spine Foundation (2025): $75,000, ECHO project — multi-site CSORN activity and patient-reported outcome capture (deformity, ERAS, MIS, CSM populations), co-investigator with Drs. Joe Kendal and Fred Nicholls.
+- Alberta Spine Foundation (2025): $75,000, ACTIVATION project, co-investigator with Drs. Joe Kendal and Fred Nicholls.
 - SPARK Alberta Project (2025): Activation-Health app (acceptance; commercialization support).
 
 ### Awards

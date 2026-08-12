@@ -42,7 +42,7 @@ Research Expertise: Skeletal muscle physiology, computational biology, 3D stocha
 ## Major Research Funding and Grants
 
 **Principal and Co-Investigator Grants:**  
-2025 Alberta Spine Foundation, $75,000 – ECHO: multi-site activity and patient-reported outcome capture in Canadian Spine Outcomes and Research Network (CSORN) patients, beginning with deformity, ERAS, MIS, and CSM populations (Co-I with Dr. Fred Nicholls).  
+2025 Alberta Spine Foundation, $75,000 – ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations (Co-I with Dr. Fred Nicholls).  
 2024 Spark Grant - McCaig Institute for Bone and Joint Health, $20,000 – ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations (Co-I with Dr. Joel Kendal).  
 2024 Science of Teaching and Learning Grant, $40,000 – Evaluating Enhanced Learning Outcomes with a multimedia library for laboratory training (Co-I with Dr. Venus Joumaa).  
 2021 CURE - Curriculum Based Undergraduate Research Experience, $10,000 – Redevelopment of Kinesiology 375 lab component for student enquiry-driven projects.  
