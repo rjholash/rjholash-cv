@@ -9,6 +9,11 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.run.xml
+*.xdv
+
+# biber rescue copies written when it cannot save the .bbl
+*-SAVE-ERROR
 
 # Generated PDFs
 cv.pdf
