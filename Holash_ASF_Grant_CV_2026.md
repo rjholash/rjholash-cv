@@ -46,11 +46,13 @@ Research Expertise: Skeletal muscle physiology, computational biology, 3D stocha
 ## Major Research Funding and Grants
 
 **Principal and Co-Investigator Research Grants:**  
-**Alberta Spine Foundation (2025), \$75,000.** Project: "ACTIVATION: Activity Capture To Investigate Voluntary AcTivity in Oncology and Normal populations". Co-investigator with Drs. Joe Kendal and Fred Nicholls.
+**Alberta Spine Foundation (2026), \$75,000.** Project: "ECHO: Multi-site activity and patient-reported outcome capture in Canadian Spine Outcomes and Research Network (CSORN) patients". Co-investigator with Drs. Fred Nicholls (PI) and Joe Kendal.
+
+**Alberta Spine Foundation (2025), \$75,000.** Project: "ACTIVATION: Activity Capture To Investigate Voluntary AcTivity in Oncology and Normal populations". Co-investigator with Drs. Fred Nicholls (PI) and Joe Kendal.
 
 **SPARK Alberta Project (2025): Activation-Health app.** Project acceptance with Drs. Joe Kendal and Fred Nicholls to advance and commercialize the technology and research application. Chief technical designer, programmer, and researcher.
 
-**Spark Grant - McCaig Institute for Bone and Joint Health (2024), \$20,000.** Project: "ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations". Co-investigator with Dr. Joel Kendal.
+**SPARC Ignite / McCaig Institute Seed Grant (2024), \$20,000.** Project: "ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations". Co-applicant and Lead Application Developer; Dr. Joe Kendal, Principal Applicant.
 
 Science of Teaching and Learning Grant (2024), \$40,000. Project: "Evaluating Enhanced Learning Outcomes: Developing a Multimedia Library with Educational Videos and Interactive Tools for Laboratory Training". Co-investigator with Dr. Venus Joumaa.
 
@@ -59,9 +61,9 @@ Faculty of Kinesiology Startup Funds (2019), \$40,000. Research startup funding 
 CURE - Curriculum Based Undergraduate Research Experience (2021), \$10,000. Project: "Redevelopment of Lab component of Kinesiology 375 so that final lab experiment is student enquiry driven".
 
 **Student Training and Development Grants (Supervisor):**  
-Biomedical Engineering-Kinesiology Summer Research Studentship (2026): John Al-Rachid \$7,500; PURE Awards: 2026 Faraja Herve Habiyakare \$7,500, 2025 Abdul-samad Ahmend \$7,000, 2022 Gavin Thomas \$7,000; NSERC Undergraduate Student Research Awards: 2025 Sunnie Vuong \$6,000, 2024 Arianna Hu \$6,000, 2023 Birtej Mangat \$6,000; Faculty Research Funding (2022): Thomas Manktelow \$7,000.
+Biomedical Engineering-Kinesiology Summer Research Studentship (2026): John Al-Rachid \$7,500; PURE Awards: 2026 Faraja Herve Habiyakare \$7,500, 2025 Abdul-Samad Ahmed \$7,000, 2022 Gavin Thomas \$7,000; NSERC Undergraduate Student Research Awards: 2025 Sunnie Vuong \$6,000, 2024 Arianna Hu \$6,000, 2023 Birtej Mangat \$6,000; Faculty Research Funding (2022): Thomas Manktelow \$7,000.
 
-**Total Grant Funding Secured:** \$239,000 total (\$185,000 in research funding, \$54,000 in student training awards)
+**Total Grant Funding Secured:** \$314,000 total (\$260,000 in research funding, \$54,000 in student training awards)
 
 ## Recent Publications (2022-2025)
 
@@ -77,6 +79,8 @@ Additional publications (2023-2024): Marinari et al. - V̇O₂ kinetics during r
 
 **Iwasyk, A., et al. (incl. Holash, R.J.) (2027). Using Smartphones for Longitudinal Assessments of Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: The ACTIVATION Pilot Study. 2027 COA/CORS/CORA Annual Meeting, Calgary, AB. Abstract 2027COA841 (co-author).**
 
+**Iwasyk, A., Kendal, J.K., Monument, M.J., Holash, R.J., Watson, L., Federico, A., & Chan, J. (2026). Characterizing longitudinal trends in free-living patient mobility and patient-reported outcomes for surgically managed metastatic bone disease using a novel smartphone application for remote patient monitoring. Oral presentation, 31st Annual Congress of the European College of Sport Science, Lausanne, Switzerland.**
+
 Al-Rachid, J. & Habiyakare, F.H., et al. (2026). Does Menopause Accentuate Stroke-Induced Muscle Weakness in Rats? / Effect of Menopause and Stroke on Skeletal Muscle Sarcomeric Proteins in a Rat Model. McCaig Summer Student Symposium / BURP Summer Student Symposium, Calgary, AB.
 
 Joumaa, V., Howard, J., Thomas, G., et al., Herzog, W. (2023). Active properties of skinned muscle fibres from children with cerebral palsy. European Muscle Conference, Florence, Italy.
@@ -86,11 +90,11 @@ Joumaa, V., Howard, J., Thomas, G., et al., Herzog, W. (2023). Active properties
 ## Research Supervision and Mentoring
 
 **Current Graduate Students (Committee Member):**  
-**MSc Alyssa Federico (2025-Present): Evaluating the Patient-Reported Outcome Measure Information System (PROMIS) in Sarcoma Patients**
+**MSc Alyssa Federico (2025-Present): Assessing surgical recovery in sarcoma using PROMIS and mobility metrics: a prospective cohort study**
 
 **Recently Graduated Students (Committee Member, 2019-2026):**  
 PhD Jim Griffiths (2019-2026): Heart Rate Novel Methods of Detection  
-**MSc Alex Iwasky (2024-2026): ACTIVATION: MSK Oncology | Mobility and Patient Reported Outcomes (PRO). Graduated March 2026.**  
+**MSc Alex Iwasyk (2024-2026): Characterizing Longitudinal Free-Living Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: A Prospective Pilot Study. Defended May 13, 2026.**  
 PhD Keenan McDougal (2021-2025): Alterations in fatigue, efficiency, and pedaling mechanics during high-intensity cycling  
 Additionally: 5 further MSc/PhD committee memberships completed 2021-2024 (Marinari, Lindstrom, Ajayai, Doroshuk, Kazakoff) spanning V̇O₂ kinetics, cycling physiology, heart-rate methods, and ovulation-tracking research.
 
@@ -98,7 +102,7 @@ Additionally: 5 further MSc/PhD committee memberships completed 2021-2024 (Marin
 BME-Kinesiology Summer Research Studentship - John Al-Rachid: Does Menopause Accentuate Stroke-Induced Muscle Weakness in Rats?  
 PURE Award - Faraja Herve Habiyakare: Effect of Menopause and Stroke on Skeletal Muscle Sarcomeric Proteins in a Rat Model  
 NSERC Award - Sunnie Vuong: Structural Characteristics of Two Muscles from Children with Cerebral Palsy  
-PURE Award - Abdul-samad Ahmend: Structural properties and mitochondrial function of cardiac muscle  
+PURE Award - Abdul-Samad Ahmed: Structural properties and mitochondrial function of cardiac muscle  
 Honours 590 - Dana Litvak: Cold Water Immersion for Exercise-Induced Muscle Damage Recovery  
 Honours 590 - Sia Gaur: Assessing Impact of Exercise on Cardiovascular Health Using Wearable Technology
 
@@ -116,4 +120,4 @@ Honours 590 - Sia Gaur: Assessing Impact of Exercise on Cardiovascular Health Us
 
 Computational skills: 3D stochastic sarcomere modeling (MCell), calcium dynamics simulation, data analytics (Python, R, MATLAB), and custom research software for exercise testing and physiological analysis. Laboratory experience: skinned fiber preparations, force measurements, calcium handling protocols, V̇O₂ analysis, cycling ergometry, and wearable/VR technology integration. Collaborative networks span engineering, computer science, and clinical medicine, including international presentations at the European Muscle Conference (2012, 2015, 2017, 2023).
 
-**Research Impact:** 15+ peer-reviewed publications, 1000+ citations, international conference presentations, \$239,000 in total research funding secured, collaborative research spanning computational biology, exercise physiology, and clinical applications.
+**Research Impact:** 15+ peer-reviewed publications, 1000+ citations, international conference presentations, \$314,000 in total research funding secured, collaborative research spanning computational biology, exercise physiology, and clinical applications.

@@ -50,7 +50,7 @@ Research Expertise: Skeletal muscle physiology, computational biology, 3D stocha
 
 **Student Training and Development Awards (Supervisor):**  
 2025 NSERC Undergraduate Student Research Award: Sunnie Vuong, $6,000 – Structural Characteristics of Two Muscles from Children with Cerebral Palsy.  
-2025 PURE Award: Abdul-samad Ahmend, $7,000 – Structural properties and mitochondrial function of cardiac muscle.  
+2025 PURE Award: Abdul-Samad Ahmed, $7,000 – Structural properties and mitochondrial function of cardiac muscle.  
 2024 NSERC Undergraduate Student Research Award: Arianna Hu, $6,000 – Effects of flash freezing on active force production.  
 2023 NSERC Undergraduate Student Research Award: Birtej Mangat, $6,000 – Mechanical properties of cardiac muscle in obese rats.  
 2022 PURE Studentship: Gavin Thomas, $7,000 – Active force in skeletal muscle fibres from children with cerebral palsy.  
@@ -85,7 +85,7 @@ Joumaa, V., Howard, J., Thomas, G., Dabgotra, S., Roberts, C., Abusara, M., Liu,
 **Current Graduate Students (Committee Member):**  
 PhD Jim Griffiths (2019–Present): Heart Rate Novel Methods of Detection  
 MSc Alyssa Federico (2025–Present): Evaluating PROMIS in Sarcoma Patients  
-MSc Alex Iwasky (2024–Present): ACTIVATION: MSK Oncology | Mobility and Patient-Reported Outcomes
+MSc Alex Iwasyk (2024–Present): ACTIVATION: MSK Oncology | Mobility and Patient-Reported Outcomes
 
 **Recently Graduated Students (Committee Member, 2021–2025):**  
 PhD Keenan McDougal (2021–2025): Fatigue, efficiency, and pedaling mechanics during high-intensity cycling  
@@ -98,12 +98,12 @@ MSc Mary Mackie (2021–2022): Step-ramp-step protocol for V?O2 response time an
 
 **Current Undergraduate Research Students (2024–2025):**  
 NSERC Award - Sunnie Vuong: Structural Characteristics of Two Muscles from Children with Cerebral Palsy  
-PURE Award - Abdul-samad Ahmend: Structural properties and mitochondrial function of cardiac muscle  
+PURE Award - Abdul-Samad Ahmed: Structural properties and mitochondrial function of cardiac muscle  
 Honours 590 - Dana Litvak: Cold Water Immersion for Exercise-Induced Muscle Damage Recovery  
 Honours 590 - Sia Gaur: Impact of exercise duration, intensity, and modality on cardiovascular health outcomes using wearable technology
 
 **Undergraduate Research Alumni (2020–2024):**  
-NSERC Award - Arianna Hu; Summer Internship - Latif Oerkhil; Honours 590 - Conner Hass; Honours 590 - Thomas Manktelow; NSERC Award - Birtej Mangat; Summer Internship - Latif Omerkhil; KNES 466 - Ashley Matesic; Faculty Research Funding - Thomas Manktelow; PURE Studentship - Gavin Thomas; KNES 490 Honours - Allysan Lui; KNES 490 Honours - Chantal Vogel; KNES 490 Honours - Andreas Cordido; Biomedical Engineering - Maleeka Malik; KNES 490 Honours - Ashley Lorenz; KNES 604 - Tara McNeil.
+NSERC Award - Arianna Hu; Summer Internship - Latif Omerkhil; Honours 590 - Conner Hass; Honours 590 - Thomas Manktelow; NSERC Award - Birtej Mangat; Summer Internship - Latif Omerkhil; KNES 466 - Ashley Matesic; Faculty Research Funding - Thomas Manktelow; PURE Studentship - Gavin Thomas; KNES 490 Honours - Allysan Lui; KNES 490 Honours - Chantal Vogel; KNES 490 Honours - Andreas Cordido; Biomedical Engineering - Maleeka Malik; KNES 490 Honours - Ashley Lorenz; KNES 604 - Tara McNeil.
 
 **Research Training Summary:** Graduate Students: 9+ committee memberships completed/ongoing. Undergraduate Students: 20+ research projects supervised; 6 NSERC/PURE awards secured.
 
