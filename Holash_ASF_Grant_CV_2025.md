@@ -9,6 +9,8 @@ header-includes:
 - "\\usepackage{unicode-math}"
 - \setmainfont{Times New Roman}
 - \usepackage[margin=1in]{geometry}
+- \usepackage{newunicodechar}
+- "\\newunicodechar{₂}{\\textsubscript{2}}"
 - \usepackage{hyperref}
 - \hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
 - \usepackage{titlesec}
@@ -92,7 +94,7 @@ PhD Jim Griffiths (2019-Present): Heart Rate Novel Methods of Detection
 **Recently Graduated Students (Committee Member, 2022-2024):**  
 PhD Gabriele Marinari (2022-2024): New approaches to characterize the V̇O₂ slow component and its physiological mechanisms  
 MSc Brynn Lindstrom (2022-2024): Does critical power underestimate thresholds in experienced exercisers  
-MSc Timi Ajayai (2023-2024): Detrended fluctuation analysis of heart rate data during constant intensity exercise  
+MSc Timi Ajayi (2023-2024): Detrended fluctuation analysis of heart rate data during constant intensity exercise  
 MSc Marissa Doroshuk (2022-2024): Novel Ovulation Research-Recruitment Methods for an App Study  
 MSc Alissa Kazakoff (2022-2024): Novel Ovulation Research-Recruitment Methods for an App
 

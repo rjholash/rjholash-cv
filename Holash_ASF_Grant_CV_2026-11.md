@@ -79,6 +79,8 @@ Additional publications (2023-2024): Marinari et al. - V̇O₂ kinetics during r
 
 **Iwasyk, A., et al. (incl. Holash, R.J.) (2027). Using Smartphones for Longitudinal Assessments of Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: The ACTIVATION Pilot Study. 2027 COA/CORS/CORA Annual Meeting, Calgary, AB. Abstract 2027COA841 (co-author).**
 
+**Iwasyk, A., Kendal, J.K., Monument, M.J., Holash, R.J., Watson, L., Federico, A., & Chan, J. (2026). Integrated Patient-Reported Outcomes and Passive Mobility Monitoring Following Metastatic Bone Disease Surgery: A Prospective Study of Feasibility and Early Recovery Patterns. Podium presentation, Musculoskeletal Tumor Society Annual Meeting, Miami, FL. 1st Place, Early Stage Investigator category.**
+
 **Iwasyk, A., Kendal, J.K., Monument, M.J., Holash, R.J., Watson, L., Federico, A., & Chan, J. (2026). Characterizing longitudinal trends in free-living patient mobility and patient-reported outcomes for surgically managed metastatic bone disease using a novel smartphone application for remote patient monitoring. Oral presentation, 31st Annual Congress of the European College of Sport Science, Lausanne, Switzerland.**
 
 Al-Rachid, J. & Habiyakare, F.H., et al. (2026). Does Menopause Accentuate Stroke-Induced Muscle Weakness in Rats? / Effect of Menopause and Stroke on Skeletal Muscle Sarcomeric Proteins in a Rat Model. McCaig Summer Student Symposium / BURP Summer Student Symposium, Calgary, AB.
@@ -96,7 +98,7 @@ Joumaa, V., Howard, J., Thomas, G., et al., Herzog, W. (2023). Active properties
 PhD Jim Griffiths (2019-2026): Heart Rate Novel Methods of Detection  
 **MSc Alex Iwasyk (2024-2026): Characterizing Longitudinal Free-Living Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: A Prospective Pilot Study. Defended May 13, 2026.**  
 PhD Keenan McDougal (2021-2025): Alterations in fatigue, efficiency, and pedaling mechanics during high-intensity cycling  
-Additionally: 5 further MSc/PhD committee memberships completed 2021-2024 (Marinari, Lindstrom, Ajayai, Doroshuk, Kazakoff) spanning V̇O₂ kinetics, cycling physiology, heart-rate methods, and ovulation-tracking research.
+Additionally: 5 further MSc/PhD committee memberships completed 2021-2024 (Marinari, Lindstrom, Ajayi, Doroshuk, Kazakoff) spanning V̇O₂ kinetics, cycling physiology, heart-rate methods, and ovulation-tracking research.
 
 **Current Undergraduate Research Students (2024-2026):**  
 BME-Kinesiology Summer Research Studentship - John Al-Rachid: Does Menopause Accentuate Stroke-Induced Muscle Weakness in Rats?  

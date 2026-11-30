@@ -91,7 +91,7 @@ MSc Alex Iwasyk (2024–Present): ACTIVATION: MSK Oncology | Mobility and Patien
 PhD Keenan McDougal (2021–2025): Fatigue, efficiency, and pedaling mechanics during high-intensity cycling  
 PhD Gabriele Marinari (2022–2024): Approaches to characterize the V?O2 slow component  
 MSc Brynn Lindstrom (2022–2024): Does critical power underestimate thresholds in experienced exercisers  
-MSc Timi Ajayai (2023–2024): Detrended fluctuation analysis of heart rate data during constant intensity exercise  
+MSc Timi Ajayi (2023–2024): Detrended fluctuation analysis of heart rate data during constant intensity exercise  
 MSc Marissa Doroshuk (2022–2024): Novel Ovulation Research-Recruitment Methods for an App Study  
 MSc Alissa Kazakoff (2022–2024): Novel Ovulation Research-Recruitment Methods for an App  
 MSc Mary Mackie (2021–2022): Step-ramp-step protocol for V?O2 response time and slow component
