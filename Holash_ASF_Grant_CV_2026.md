@@ -73,9 +73,15 @@ Joumaa, V., Syed, F., Howard, J.J., Thomas, G.K., Omerkhil, L., Dabgotra, S., Ob
 Additional publications (2023-2024): Marinari et al. - V̇O₂ kinetics during ramp-incremental exercise (*American Journal of Physiology-RICP*, 2024; *Medicine & Science in Sports & Exercise*, 2024); MacIntosh & Holash - Cardiac Function in Exercise and Skeletal Muscle Structure chapters, *Open Textbook of Exercise Physiology* (2023, 2024); Cossich et al. - Technological Breakthroughs in Sport, *Applied Sciences* (2023) and *Encyclopedia.pub* (2024).
 
 **Recent Conference Presentations:**  
+**Ludwig, T.E., Holash, J., Kendal, J.K., & Nicholls, F. (2027). ACTIVATION: A Digital Health Platform for Objective Remote Functional Recovery Monitoring and Surgical Outcome Evaluation in an Adult Spinal Deformity Population. 2027 COA/CORS/CORA Annual Meeting, Calgary, AB. Abstract submitted.**
+
+**Iwasyk, A., et al. (incl. Holash, R.J.) (2027). Using Smartphones for Longitudinal Assessments of Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: The ACTIVATION Pilot Study. 2027 COA/CORS/CORA Annual Meeting, Calgary, AB. Abstract 2027COA841 (co-author).**
+
 Al-Rachid, J. & Habiyakare, F.H., et al. (2026). Does Menopause Accentuate Stroke-Induced Muscle Weakness in Rats? / Effect of Menopause and Stroke on Skeletal Muscle Sarcomeric Proteins in a Rat Model. McCaig Summer Student Symposium / BURP Summer Student Symposium, Calgary, AB.
 
 Joumaa, V., Howard, J., Thomas, G., et al., Herzog, W. (2023). Active properties of skinned muscle fibres from children with cerebral palsy. European Muscle Conference, Florence, Italy.
+
+**Media:** **UToday (UCalgary News), Sept. 17, 2026: "[ACTIVATION Health: Made-at-UCalgary app aims to change how recovery is measured](https://www.ucalgary.ca/news/activation-health-made-ucalgary-app-aims-change-how-recovery-measured)".**
 
 ## Research Supervision and Mentoring
 
